@@ -25,6 +25,12 @@ const description =
         />
       </a>
 
+      <div class="header-contact" aria-label="Contact Hillside HVAC & Home Repair">
+        <a href="tel:+18453924678">(845) 392-4678</a>
+        <a href="mailto:kyle.hillsidehvac@gmail.com">Email</a>
+        <a href="https://www.facebook.com/profile.php?id=61589024518225" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+
       <nav aria-label="Main navigation">
         <a href="/#services">Services</a>
 	<a href="/about">About</a>
@@ -202,6 +208,26 @@ document.querySelectorAll("[data-service-preview]").forEach((link) => {
     justify-content: space-between;
     align-items: center;
     gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  .header-contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .header-contact a {
+    color: var(--navy);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .header-contact a:hover {
+    color: var(--red);
   }
 
   .logo img {
