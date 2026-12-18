@@ -8,9 +8,17 @@ const description =
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <!-- Google tag (gtag.js) -->
+      <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18613895328"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-18613895328');
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hillside HVAC & Home Repair | Dutchess County, NY</title>
+    <title>About Hillside HVAC | Local HVAC Company in Dutchess County, NY</title>
     <meta name="description" content={description} />
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#1f305c" />
@@ -133,6 +141,28 @@ const description =
       />
 	</a>
       <p>Serving Dutchess County, New York.</p>
+      <div class="footer-social">
+  <a
+    href="https://share.google/wZm2i79wXbC6VmuHt"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Find Hillside HVAC on Google"
+  >
+    <img src="/images/google-icon.png" alt="" />
+    Find us on Google
+  </a>
+
+  <a
+    href="https://www.facebook.com/profile.php?id=61589024518225"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Follow Hillside HVAC on Facebook"
+  >
+    <img src="/images/facebook-icon.png" alt="" />
+    Follow us on Facebook
+  </a>
+</div>
+      <p><a href="/privacy/">Privacy Policy</a></p>
       <p>© {new Date().getFullYear()} {businessName}. All rights reserved.</p>
     </footer>
 
@@ -538,6 +568,57 @@ footer img {
   height: 65px !important;
 }
 
+  footer a {
+    color: white;
+  }
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 12px 0;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 260px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-social a:hover {
+  text-decoration: underline;
+}
+
+.footer-social img {
+  width: 24px !important;
+  height: 24px !important;
+  max-width: 24px;
+  object-fit: contain;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  flex-shrink: 0;
+}
+
+@media (max-width: 700px) {
+  .footer-social {
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .footer-social a {
+    width: 260px;
+  }
+}
+
     nav {
       flex-wrap: wrap;
       justify-content: center;
@@ -580,5 +661,13 @@ footer img {
     .service-grid {
       grid-template-columns: 1fr;
     }
+    .area-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.area-list li {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
   }
 </style>

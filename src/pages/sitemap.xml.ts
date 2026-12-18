@@ -2,11 +2,12 @@ import type { APIRoute } from 'astro';
 
 const pages = [
   '',
-  'repair',
-  'maintain',
-  'improve',
-  'about',
-  'contact',
+  'repair/',
+  'maintain/',
+  'improve/',
+  'about/',
+  'contact/',
+  'privacy/'
 ];
 
 export const GET: APIRoute = ({ site }) => {
